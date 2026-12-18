@@ -1,13 +1,7 @@
-Building local-first desktop utilities, AI agent tooling, and observability systems with **Go**, **TypeScript**, and **Rust**.
+<p align="center">
+  <img src="./banner.jpg" alt="Architectural light" width="100%" />
+</p>
 
-### Workstation
-
-```powershell
-# Windows
-irm https://raw.githubusercontent.com/Zhaoyikaiii/dot/main/scripts/bootstrap.ps1 | iex
-```
-
-```sh
-# macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/Zhaoyikaiii/dot/main/scripts/bootstrap.sh | sh
-```
+<p align="center">
+  <sub>Mostly curious, occasionally shipping.</sub>
+</p>
