@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <sub>Mostly curious, occasionally shipping.</sub>
+  <sub>As you think, so shall you become.</sub>
 </p>
